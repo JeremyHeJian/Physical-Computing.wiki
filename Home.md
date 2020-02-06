@@ -4,5 +4,5 @@ Welcome to the Physical-Computing wiki!
 
 
 
-[![Everything Is AWESOME](https://imgur.com/0ddLKhg)](https://youtu.be/bUfnJBgJHmI)
+[![SOS Signal](https://imgur.com/0ddLKhg)](https://youtu.be/bUfnJBgJHmI)
 
