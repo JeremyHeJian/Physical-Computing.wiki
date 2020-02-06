@@ -4,5 +4,5 @@ Welcome to the Physical-Computing wiki!
 
 
 
-[![SOS Signal](https://imgur.com/0ddLKhg)](https://youtu.be/bUfnJBgJHmI)
+[![SOS Signal](https://i.imgur.com/0ddLKhg.png)](https://youtu.be/bUfnJBgJHmI)
 
