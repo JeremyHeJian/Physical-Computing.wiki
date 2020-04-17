@@ -46,10 +46,15 @@ The passive buzzer is a speaker basically, and the potentiometer is the volume c
 
 
 ### Video
-[Click](https://youtu.be/xfbDtHoLsJ8)
+[Click](https://youtu.be/ZBj8qFAkomY)
 
 ## Issue and Next Steps
 * First of all, due to the lack of components, I only added 5 buttons to the saxophone, which means, I can only play C4 D4 E4 F4 G4, 5 note, considering the fingering of FS4, the total notes of my saxophone is only 6, so I need to add  extra 8 buttons at least to complete an octave, and a overtone button to extend another octave. 
 * Need to add another input method.
 Unlike piano, wind instruments need both your hands and your mouth, so the saxophone need a mouthpiece to control the air flow, in my case, this electronic mouthpiece should be able to control the volume of the instrument. My original plan is to use a pressure sensor to detect the air flow from my mouth, but I don't have that, luckily, I have a DHT1 Temperature and Humidity Module, so I changed the plan to detect the humidity around the mouthpiece since the air flow from your mouth will contain a lot of water vapor and it works, when I blew the sensor, the humidity did increased, however, after doing some research, I found that's impossible to modify volume by code in Arduino Uno circuit. So, I might change the volume controlling component into a switch, by doing so, I can reduce the annoying extra tones in changing fingering, I would probably try photoresistor to achieve it.
+* Change the buzzer
+
+Change the passive buzzer into a microphone will help improve the tone, and its volume should be able to get controlled by other sensor. 
+
+
 
