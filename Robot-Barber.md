@@ -40,7 +40,7 @@ The final product didn't reach my expectation, I think the main problem is that 
 
 
 ### Video
-[Click](https://youtu.be/ZBj8qFAkomY)
+[Click](https://youtu.be/_2KkJzSBQmE)
 
 ## Issue and Next Steps
 * First, the button switch cannot switch modes like the emotion LED project.
